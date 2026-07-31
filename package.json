@@ -15,7 +15,8 @@
 		"build": "webpack",
 		"prepack": "yarn build",
 		"pkg": "pkg . --out-path=dist/",
-		"test": "jest"
+		"test": "jest",
+		"test:network": "cross-env RUN_NETWORK_TESTS=true jest src/provider/bilivideo.test.js --runInBand"
 	},
 	"pkg": {
 		"targets": [
